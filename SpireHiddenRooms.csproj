@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <GamePath Condition="'$(GamePath)' == ''">D:\steam\steamapps\common\Slay the Spire 2</GamePath>
+    <GameAssemblies>$(GamePath)/data_sts2_windows_x86_64</GameAssemblies>
+    <DefaultItemExcludes>$(DefaultItemExcludes);.tools/**;dist/**</DefaultItemExcludes>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="src/**/*.cs" />
+    <Reference Include="sts2" HintPath="$(GameAssemblies)/sts2.dll" Private="false" />
+    <Reference Include="GodotSharp" HintPath="$(GameAssemblies)/GodotSharp.dll" Private="false" />
+    <Reference Include="0Harmony" HintPath="$(GameAssemblies)/0Harmony.dll" Private="false" />
+  </ItemGroup>
+  <Target Name="CheckGamePath" BeforeTargets="ResolveAssemblyReferences" Condition="!Exists('$(GameAssemblies)/sts2.dll')">
+    <Error Text="Slay the Spire 2 assemblies were not found. Pass -p:GamePath to point to your Steam game directory." />
+  </Target>
+</Project>

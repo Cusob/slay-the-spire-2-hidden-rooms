@@ -1,0 +1,12 @@
+{
+  "id": "SpireHiddenRooms",
+  "name": "尖塔隐藏房 · Spire Hidden Rooms",
+  "author": "Spire Hidden Rooms",
+  "description": "每幕有三间普通隐藏房、一间超级隐藏房和一间红色隐藏房。向地图投掷指定药水来揭示它们。 / Each act has three Secret Rooms, one Super Secret Room, and one Red Secret Room. Throw eligible potions at the map to reveal them.",
+  "version": "v0.3.5",
+  "min_game_version": "0.113.1",
+  "has_pck": false,
+  "has_dll": true,
+  "dependencies": [],
+  "affects_gameplay": true
+}

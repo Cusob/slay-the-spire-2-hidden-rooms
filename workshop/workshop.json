@@ -1,0 +1,9 @@
+{
+  "title": "尖塔隐藏房：赌一瓶？",
+  "description": "[h1]尖塔隐藏房：赌一瓶？[/h1]\n\n打完这场战斗，打开地图，突然觉得旁边那块空地有点可疑……\n\n这里是不是藏着什么？\n\n背包里刚好还有瓶药水。要不要试试？\n\n[b]万一真有东西呢？[/b]\n\n这个 Mod 受到《以撒的结合》隐藏房机制的启发，给《杀戮尖塔 2》的地图加入了可以靠观察路线、投掷药水来发现的隐藏房间。\n\n[h2]怎么寻找隐藏房？[/h2]\n\n[list]\n[*]每幕藏有 3 间普通隐藏房、1 间超级隐藏房和 1 间红色隐藏房。\n[*]普通隐藏房通常藏在有 3 条连线的节点附近，超级隐藏房则藏在有 2 条连线的节点附近。\n[*]红色隐藏房比较特别，它藏在羊皮纸地图左侧或右侧的黑暗里。\n[*]打完当前房间后，打开地图，把[b]伤害型药水[/b]扔向你怀疑的位置。\n[*]只要药水的爆炸范围擦到隐藏节点的边缘，就能把它揭示出来！\n[*]发现后，从与它相连的原版房间进入。\n[/list]\n\n[b]注意：只有伤害型药水才能炸出隐藏房。药水扔偏了，这瓶就真的没了！[/b]\n\n[h2]里面有什么？[/h2]\n\n隐藏房可能是宝箱、事件，也可能是一处能让你喘口气的篝火。\n\n超级隐藏房和红色隐藏房则可能藏着更加丰厚的奖励，甚至是一些意想不到的惊喜。\n\n至于具体是什么……自己炸开看看吧！\n\n[h2]其他说明[/h2]\n\n目前支持 7 种可投掷的药水。如果不想费心猜位置，也可以在设置中开启「显示隐藏房位置」。\n\n[b]适用于单人标准地图。[/b]\n\n下一次打开地图时，不妨多看两眼那些空白的位置。\n\n[b]说不定，你离一间隐藏房只差一瓶药水。[/b]\n\n[h2]English[/h2]\n\nInspired by The Binding of Isaac's secret rooms, this mod brings hidden rooms to Slay the Spire 2!\n\nStudy the map, look for suspicious gaps, and throw a [b]damage-dealing potion[/b] to uncover hidden rooms. If the blast touches a hidden node, it will be revealed. Miss your throw, and the potion is gone!\n\nEach Act contains 3 Secret Rooms, 1 Super Secret Room, and 1 Red Secret Room. Some hide treasure, events, or rest sites. Others may hold far greater surprises...\n\nSupports 7 throwable potion types, an optional reveal setting, and single-player standard maps.",
+  "visibility": "public",
+  "changeNote": "v0.3.5 修复游戏 v0.114.0 的加载问题，适配新版双遗物宝箱。 / Fixed loading on game v0.114.0 and adapted the two-relic chest to the new relic selection flow.",
+  "tags": [],
+  "dependencies": [],
+  "contentDescriptors": []
+}
